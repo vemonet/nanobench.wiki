@@ -29,7 +29,10 @@ http://localhost:37373/search
 
 Click on **add evidence** at the right of the Nanopub URL
 
+![Add evidence](add-evidence-search-screenshot.png)
 
+---
 
 Add the evidences information in the prefilled Nanopub template:
 
+![Add evidence](add-evidence-template-screenshot.png)
