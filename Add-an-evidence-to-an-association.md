@@ -1,4 +1,6 @@
-# Add evidence to an association published as a Nanopub
+This tutorial will show you how to add evidence to an association published as a Nanopub.
+
+The evidence model uses the [BioLink model](https://biolink.github.io/biolink-model/docs/)
 
 ## Start the Nanobench
 
