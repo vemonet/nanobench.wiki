@@ -1,0 +1,35 @@
+# Add evidence to an association published as a Nanopub
+
+## Start the Nanobench
+
+You will need to have [maven installed](https://maven.apache.org/install.html) to start the application from the source code.
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/vemonet/nanobench.git
+cd nanobench
+```
+
+2. Start the Nanobench at http://localhost:37373 
+
+```bash
+mvn clean tomcat7:run
+```
+
+> N.B.: a precompiled jar will be provided later.
+
+## Search for the association
+
+Use the Nanobench Search page:
+
+http://localhost:37373/search
+
+## Add an evidence
+
+Click on **add evidence** at the right of the Nanopub URL
+
+
+
+Add the evidences information in the prefilled Nanopub template:
+
