@@ -1,10 +1,10 @@
-This tutorial will show you how to add evidence to an association published as a Nanopub using the Nanobench 🛋️
+This tutorial will show you how to add evidence to an association published as a Nanopub using the Nanobench.
 
 The evidences uses the [BioLink model](https://biolink.github.io/biolink-model/docs/).
 
 Duration: 10min
 
-## Start the Nanobench
+## Start the Nanobench 🛋️
 
 You will need to have [maven installed](https://maven.apache.org/install.html) to start the application from the source code.
 
@@ -23,13 +23,13 @@ mvn clean tomcat7:run
 
 > N.B.: a precompiled jar will be provided later.
 
-## Search for the association
+## Search for the association 🔎
 
 Use the Nanobench Search page:
 
 http://localhost:37373/search
 
-## Add an evidence
+## Add an evidence 📝
 
 Click on **add evidence** at the right of the Nanopub URL
 
