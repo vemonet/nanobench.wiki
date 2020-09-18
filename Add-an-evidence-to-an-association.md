@@ -23,6 +23,19 @@ mvn clean tomcat7:run
 
 > N.B.: a precompiled jar will be provided later.
 
+# Create an association 🔗
+
+1. Go to http://localhost:37373/publish
+
+2. Click on the template **[Defining a biomedical association](http://localhost:37373/publish)**
+
+3. Fill the association informations with autocomplete:
+
+   *  `subject` and `object` with the [Translator Name Resolver](http://robokop.renci.org:2434/docs)
+   *  `relation` with the [BioLink model through BioPortal search API](https://bioportal.bioontology.org/ontologies/BLM) (only classes available, properties no properly parsed by BioPortal)
+
+![Create an association](add-association-template-screenshot.png)
+
 # Search for the association 🔎
 
 Use the Nanobench Search page:
