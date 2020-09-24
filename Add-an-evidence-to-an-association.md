@@ -17,7 +17,7 @@ You need to have Java installed (version 1.7 or higher), which you can [download
 2. Run the jar:
 
 ```bash
-java -jar nanobench.jar
+java -jar nanobench.jar -httpPort 37373 -resetExtract
 ```
 
 > Access at http://localhost:37373
