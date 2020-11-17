@@ -7,3 +7,7 @@ When new features are added:
 2. Once the feature is added: pull request to https://github.com/peta-pico/nanobench
 3. Merge the `master` branch (clone of the original nanobench master) to the `main` branch (which has some changes specific for the Translator project)
 4. Build the Nanobench from the `main` branch
+
+```bash
+mvn clean tomcat7:run
+```
