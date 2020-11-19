@@ -27,9 +27,11 @@ git checkout -b add-new-feature
 ```
 
 2. Once the feature is added: pull request to https://github.com/peta-pico/nanobench/compare
-3. Merge the `master` branch (clone of the original nanobench master) in the `main` branch (which has some changes specific for the Translator project and is used as default branch)
+3. Merge your new branch to `master` branch (the clone of the original nanobench master), then the `master` in the `main` branch (which has some changes specific for the Translator project and is used as default branch)
 
 ```bash
+git checkout master
+git merge add-new-feature
 git checkout main
 git merge master
 ```
