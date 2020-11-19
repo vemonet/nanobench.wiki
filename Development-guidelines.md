@@ -10,7 +10,7 @@ cd nanobench
 * `main` branch for the Translator project Nanobench
 * `master` branch for the original [peta-pico/nanobench ](https://github.com/peta-pico/nanobench)
 
-Start the Nanobench on http://localhost:37373
+Start the Nanobench on http://localhost:37373 🛋️
 
 ```bash
 mvn clean tomcat7:run
