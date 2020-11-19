@@ -4,10 +4,13 @@ Clone the repository 📥
 
 ```bash
 git clone https://github.com/vemonet/nanobench.git
+cd nanobench
 ```
 
 * `main` branch for the Translator project Nanobench
 * `master` branch for the original [peta-pico/nanobench ](https://github.com/peta-pico/nanobench)
+
+Start the Nanobench:
 
 ```bash
 mvn clean tomcat7:run
