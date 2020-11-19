@@ -1,10 +1,40 @@
-## Updating templates for integrated button
+## Start the Nanobench from source code for development
+
+Clone the repository 📥
+
+```bash
+git clone https://github.com/vemonet/nanobench.git
+```
+
+* `main` branch for the Translator project Nanobench
+* `master` branch for the original [peta-pico/nanobench ](https://github.com/peta-pico/nanobench)
+
+```bash
+mvn clean tomcat7:run
+```
+
+> Access at http://localhost:37373
+
+
+## Updating the Nanobench for the Translator
 
 When new features are added:
 1. Create a new branch from `master` (which is kept synchronized with the original Nanobench)
-2. Once the feature is added: pull request to https://github.com/peta-pico/nanobench
-3. Merge the `master` branch (clone of the original nanobench master) to the `main` branch (which has some changes specific for the Translator project)
-4. Build the Nanobench from the `main` branch
+
+```bash
+git checkout master
+git checkout -b add-new-feature
+```
+
+2. Once the feature is added: pull request to https://github.com/peta-pico/nanobench/compare
+3. Merge the `master` branch (clone of the original nanobench master) in the `main` branch (which has some changes specific for the Translator project and is used as default branch)
+
+```bash
+git checkout main
+git merge master
+```
+
+4. Build the Nanobench from the `main` branch for the Translator project
 
 ```bash
 mvn clean tomcat7:run
