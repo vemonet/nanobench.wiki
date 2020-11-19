@@ -46,8 +46,8 @@ mvn clean tomcat7:run
 
 ### Add button to template embedded in Nanopubs
 
-The button `add evidence` can be easily updated in this file: `src/main/java/org/petapico/nanobench/NanopubItem.java` in the `main` branch
+The button `add evidence` embedded on each nanopublication can be updated in this file: `src/main/java/org/petapico/nanobench/NanopubItem.java` in the `main` branch (change only related to the Translator)
 
 ### Change the API resolution in templates
 
-In `template.java` the method `getPossibleValuesFromApi`
+To change how Nanobench resolves API in Nanopublications templates: go in `template.java`, check the method `getPossibleValuesFromApi` (OLS API, Translator NameResolution API, etc)
