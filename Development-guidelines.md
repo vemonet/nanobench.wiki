@@ -42,6 +42,18 @@ git merge master
 mvn clean tomcat7:run
 ```
 
+## Build the nanobench.jar
+
+Go to the `package/` folder and run:
+
+```bash
+./package.sh 
+```
+
+It will generate a `nanobench.jar` file and some `.zip` files.
+
+> You can upload the `nanobench.jar` file as a release on GitHub
+
 ## Where to go
 
 ### Add button to template embedded in Nanopubs
