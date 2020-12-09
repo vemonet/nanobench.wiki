@@ -39,7 +39,8 @@ mvn clean tomcat7:run
    * Define the type of relation using the Relation Ontology from the Ontology Lookup Service API
    * Define the category of the relation with the [BioLink model through BioPortal search API](https://bioportal.bioontology.org/ontologies/BLM) (N.B.: only classes available, properties no properly parsed by BioPortal).
 
-![Create an association](add-association-template-screenshot.png)
+![Create an drug indication](add-drug-indication-template-screenshot.png)
+
 
 # Search for the association 🔎
 
